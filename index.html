@@ -57,7 +57,7 @@
     <h2><img src="art/irgendwo/logo.svg" width="618" height="140" alt="Irgendwo"></h2>
     <p class="about">Wander a huge, crowded cyberpunk city at night, on foot, and pick up odd jobs along the way.</p>
     <span class="play">Play</span>
-    <p class="needs">Works in current Chrome or Edge, and Safari 26 or newer. Play with keyboard and mouse, a gamepad or touch. Headphones help.</p>
+    <p class="needs">Chrome is the only recommended browser. Play with keyboard and mouse, a gamepad or touch. Headphones help.</p>
   </a></li>
 
 </ul>
@@ -65,7 +65,7 @@
 <script>
 { // Say so up front when this browser can't run a WebGPU game. The link still works, and the game explains what to do.
   const warn = (text) => { for (const g of document.querySelectorAll('[data-needs=webgpu]')) { g.classList.add('cannot'); g.querySelector('.needs').textContent = text; } };
-  if (!navigator.gpu) warn('This browser can’t run this game. Open this page in current Chrome or Edge, or in Safari 26 or newer.');
+  if (!navigator.gpu) warn('This browser can’t run this game. Open this page in Chrome, the only recommended browser.');
   else navigator.gpu.requestAdapter().then((a) => { if (!a) warn('This browser found no graphics hardware to use. Turn on graphics acceleration in its settings, or try another computer.'); }, () => {});
 }
 </script>
