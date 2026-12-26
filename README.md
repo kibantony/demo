@@ -1,0 +1,23 @@
+# Demo
+
+Games to play in the browser: **https://kibantony.github.io/demo/**
+
+GitHub Pages serves this repository as it is, from the root of `main`. There is no build step, and a push is live a minute or two later.
+
+| | |
+|---|---|
+| `index.html` | the page where you pick a game |
+| `irgendwo/` | the built game, at [/demo/irgendwo/](https://kibantony.github.io/demo/irgendwo/) |
+| `art/` | each game's poster and logo, and the link preview picture |
+
+## Update Irgendwo
+Run `npm run build` in the game's own repository, copy its `dist/index.html` to `irgendwo/index.html` here, then commit and push.
+
+## Add a game
+1. Put the built game in its own folder, with an `index.html`. Its files must load from relative paths (in Vite, `base: './'`).
+2. Put a landscape picture in `art/<game>/`.
+3. In `index.html`, copy the `<li>` block and change the link, picture, name and text. The name can be plain text in place of a logo. Drop `data-needs="webgpu"` if the game doesn't use WebGPU.
+
+One game fills the screen, and more share it side by side.
+
+This repository is public, so only built games belong here. The font is Archivo, under the [SIL Open Font License](fonts/OFL.txt).
