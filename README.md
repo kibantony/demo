@@ -8,10 +8,14 @@ GitHub Pages serves this repository as it is, from the root of `main`. There is 
 |---|---|
 | `index.html` | the page where you pick a game |
 | `irgendwo/` | the built game, at [/demo/irgendwo/](https://kibantony.github.io/demo/irgendwo/) |
+| `jedentag/` | the built game, at [/demo/jedentag/](https://kibantony.github.io/demo/jedentag/) |
 | `art/` | each game's poster and logo, and the link preview picture |
 
 ## Update Irgendwo
 Run `npm run build` in the game's own repository, copy its `dist/index.html` to `irgendwo/index.html` here, then commit and push.
+
+## Update Jedentag
+Run `npx tsc --noEmit && npx vite build --base=./` in the game's own repository, replace everything in `jedentag/` here with the contents of its `dist/`, then commit and push.
 
 ## Add a game
 1. Put the built game in its own folder, with an `index.html`. Its files must load from relative paths (in Vite, `base: './'`).
