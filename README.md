@@ -9,11 +9,10 @@ GitHub Pages serves this repository as it is, from the root of `main`. There is 
 | `index.html` | the page where you pick a game |
 | `irgendwo/` | the built game, at [/demo/irgendwo/](https://kibantony.github.io/demo/irgendwo/) |
 | `jedentag/` | the built game, at [/demo/jedentag/](https://kibantony.github.io/demo/jedentag/) |
-| `update-irgendwo.mjs` | puts a new build of Irgendwo into `irgendwo/` |
 | `art/` | each game's poster and logo, and the link preview picture |
 
 ## Update Irgendwo
-Run `npm run build` in the game's own repository, then `node update-irgendwo.mjs <path to its dist folder>` here, then commit and push. The script replaces everything in `irgendwo/` and stores the model files compressed, about 120 MB in place of 440. Each update adds what changed in them to this repository for good, and GitHub Pages allows a site of 1 GB and about 100 GB of downloads a month.
+Run `npm run deploy` in the game's own repository. It builds the game, replaces everything in `irgendwo/` here, pushes, and waits until the page is live. The model files are stored compressed, about 120 MB in place of 440. Each update adds what changed in them to this repository for good, and GitHub Pages allows a site of 1 GB and about 100 GB of downloads a month.
 
 ## Update Jedentag
 Run `npx tsc --noEmit && npx vite build --base=./` in the game's own repository, replace everything in `jedentag/` here with the contents of its `dist/`, then commit and push.
